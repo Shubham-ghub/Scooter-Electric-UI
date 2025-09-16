@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100%;
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+header{
+    height: 100%;
+    width: 100%;
+    
+}
+.navbar{
+    height: 5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1% 7%;
+    width: 100%;
+    font-size: 70%;
+    
+}
+.logo{
+    color:#026350 ;
+    width: 10%;
+   
+   
+}
+.menu{
+    display: flex;
+    align-items: center;
+    justify-content:space-around ;
+    position: relative;
+    right: 3rem;
+    width: 10%;
+    
+    h2{
+        font-size: .8rem;
+    }
+    
+}
+.nav-links{
+    width: 60%;
+    display: flex;
+    align-items: center;
+    
+    
+}
+ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    list-style: none;
+    width: 50%;
+    font-weight: 600;
+}
+.storebtn{
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 7%;
+}
+/*  hero section start */
+main{
+    height: 45rem;
+    width: 100%;
+    padding: 2% 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.hero-img{
+
+    height: 60%;
+    width: 50%;
+    color: #016150;
+
+     #cycle-img{
+       height: 30rem;
+       width: 100%;
+       position: relative;
+       left: 6rem;
+       bottom: 1.5rem;
+     }
+     h1{
+        color: #016150;
+        transform:scaleY(3.5) ;
+        line-height: 2.7;
+        font-size: 7rem;
+        position: relative;
+        top: -50rem;
+        z-index: -1;
+      
+    }
+  
+     
+}
+.price-tag{
+    position: relative;
+    top:-27rem;
+    left: 10rem;
+     
+}
+.hero-content{
+    width: 25%;
+    
+    
+}
+button{
+  background-color: #016150;
+  color: white;
+  padding: .8rem 1.8rem;
+  margin-top: 2rem;
+  border-radius: 2rem;
+  border: white;
+
+  
+  
+}
+#overview{
+    position: relative;
+    bottom:-11rem;
+    left: 6rem;
+}
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.detail-box{
+    height: 7rem;
+    width: 85%;
+    border: 1px solid black;
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    font-size: 80%;
+    text-align: center;
+     
+    h3{
+        color: #0c8a71;
+    }
+    .batteray{
+        border-right: .5px solid gray;
+        padding-right: 3.5rem;
+    }
+    .dinamo{
+        border-right: .5px solid gray;
+        padding-right: 3.5rem;
+    }
+    .speed{
+        border-right: .5px solid gray;
+        padding-right: 3.5rem;
+    }
+    .mileage{
+        border-right: .5px solid gray;
+        padding-right: 3.5rem;
+    }
+    
+
+}
